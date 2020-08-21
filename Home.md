@@ -4,7 +4,6 @@
 
 * [Upload files to AWS S3](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Upload-Files-to-AWS-S3.)
 
-![](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/blob/master/images/im1.png)
 * View, Download, Delete the uploaded files.
 ![](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/blob/master/images/im3.png)
 * View Dataset Insights.( Basic Statistics of the data along with feature correlations with target column)
