@@ -4,8 +4,7 @@
 
 * [Upload files to AWS S3](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Upload-Files-to-AWS-S3.)
 
-* View, Download, Delete the uploaded files.
-![](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/blob/master/images/im3.png)
+*[View,Download,Delete the uploaded files.](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View,-Download,-Delete-the-uploaded-files.)
 * View Dataset Insights.( Basic Statistics of the data along with feature correlations with target column)
 * View Plotly visualization of data to visulatize multiple features in 2D or 3D to identify any relations. [[https://dash.plotly.com/]]
 ![](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/blob/master/images/im12.png)
