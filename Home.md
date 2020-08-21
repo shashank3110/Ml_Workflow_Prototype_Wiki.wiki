@@ -11,8 +11,8 @@
 * [View Facets based visualization of Data using Facets Overview (high level visualization) and Facets Dive (granular data point level visualization).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Facets-Visualization.) [[https://pair-code.github.io/facets/]]
 * [Start a Training job  (currently only for .csv data) in following two ways: Sklearn/AutoML](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Start-Training-Job.)
 
-* View basic model performance metrics (e.g. barplot of mse of two models).
-![](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/blob/master/images/im7.png)
+* [View basic model performance metrics (e.g. barplot of mse of two models).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Model-Performance.)
+
 
 * [View and download training job artifacts file for eg: predictions file for test set, evaluation metrics file.](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Training-Artifacts.)
 
