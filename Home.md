@@ -11,6 +11,7 @@
 * [View Facets based visualization of Data using Facets Overview (high level visualization) and Facets Dive (granular data point level visualization).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Facets-Visualization.) ([[https://pair-code.github.io/facets/]])
 * [Start a Training job  (currently only for .csv data) in following two ways: Sklearn/AutoML](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Start-Training-Job.)
 
+* [Detect Ouliers  (currently only for .csv data) ](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Start-Training-Job.)
 * [View basic model performance metrics (e.g. barplot of mse of two models).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Model-Performance.)
 
 
