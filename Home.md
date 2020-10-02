@@ -13,7 +13,7 @@
 
 * [Detect Ouliers  (currently only for .csv data) ](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/Train-and-Get-Outliers)
 
-* [View basic model performance metrics (e.g. barplot of mse of two models).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Model-Performance.)
+* [View basic model performance metrics (e.g. barplot for mse of two models).](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Model-Performance.)
 
 
 * [View and download training job artifacts file for eg: predictions file for test set, evaluation metrics file.](https://github.com/shashank3110/Ml_Workflow_Prototype_Wiki/wiki/View-Training-Artifacts.)
